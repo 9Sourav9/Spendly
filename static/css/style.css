@@ -292,6 +292,46 @@ a { color: inherit; text-decoration: none; }
 .mock-bar-health { background: #8b5e83; }
 
 /* ------------------------------------------------------------------ */
+/* Video modal                                                         */
+/* ------------------------------------------------------------------ */
+
+.video-modal {
+    width: min(800px, 92vw);
+    max-width: none;
+    margin: auto;
+    border: none;
+    border-radius: var(--radius-md);
+    background: var(--ink);
+    overflow: visible;
+}
+
+.video-modal::backdrop { background: rgba(0,0,0,0.7); }
+
+.video-modal-content {
+    position: relative;
+    padding: 2.75rem 0.75rem 0.75rem;
+}
+
+.video-modal-close {
+    position: absolute;
+    top: 0.35rem;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    color: var(--paper);
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.video-modal-frame {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+/* ------------------------------------------------------------------ */
 /* Buttons                                                             */
 /* ------------------------------------------------------------------ */
 
